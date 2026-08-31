@@ -1,17 +1,16 @@
-import 'package:basic_app1/components/custom_bottom_nav.dart';
 import 'package:flutter/material.dart';
 import '../components/food_item_card.dart';
 import '../components/order_card.dart';
 import '../core/theme.dart';
 
 class HomeScreen extends StatelessWidget {
-  const HomeScreen({Key? key}) : super(key: key);
+  const HomeScreen({super.key});
 
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
-      backgroundColor: AppTheme.backgroundLight,
-      body: SafeArea(
+    return Container(
+      color: AppTheme.backgroundLight,
+      child: SafeArea(
         child: SingleChildScrollView(
           child: Padding(
             padding: const EdgeInsets.all(20.0),
@@ -173,16 +172,6 @@ class HomeScreen extends StatelessWidget {
           ),
         ),
       ),
-      // Floating Action Button embedded in bottom nav area
-      floatingActionButtonLocation: FloatingActionButtonLocation.centerDocked,
-      floatingActionButton: FloatingActionButton(
-        onPressed: () {},
-        backgroundColor: AppTheme.primaryGreen,
-        child: const Icon(Icons.receipt_long, color: Colors.white),
-        elevation: 4,
-        shape: const CircleBorder(),
-      ),
-      bottomNavigationBar: const CustomBottomNav(),
     );
   }
 
