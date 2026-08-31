@@ -1,5 +1,7 @@
+import 'package:basic_app1/components/custom_bottom_nav.dart';
 import 'package:flutter/material.dart';
 import '../components/food_item_card.dart';
+import '../components/order_card.dart';
 import '../core/theme.dart';
 
 class HomeScreen extends StatelessWidget {
@@ -17,110 +19,110 @@ class HomeScreen extends StatelessWidget {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 // Header
-                // Row(
-                //   mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                //   children: [
-                //     Row(
-                //       children: [
-                //         const CircleAvatar(
-                //           radius: 24,
-                //           backgroundColor: AppTheme.primaryGreen,
-                //           child:
-                //               Text('RK', style: TextStyle(color: Colors.white)),
-                //         ),
-                //         const SizedBox(width: 12),
-                //         Column(
-                //           crossAxisAlignment: CrossAxisAlignment.start,
-                //           children: [
-                //             const Text(
-                //               "Ratana's Kitchen",
-                //               style: TextStyle(
-                //                 fontSize: 18,
-                //                 fontWeight: FontWeight.bold,
-                //               ),
-                //             ),
-                //             Container(
-                //               padding: const EdgeInsets.symmetric(
-                //                   horizontal: 8, vertical: 2),
-                //               decoration: BoxDecoration(
-                //                 color: Colors.white,
-                //                 borderRadius: BorderRadius.circular(8),
-                //                 border: Border.all(color: Colors.grey[300]!),
-                //               ),
-                //               child: const Text(
-                //                 'Cookstro',
-                //                 style: TextStyle(
-                //                     fontSize: 10, color: AppTheme.textLight),
-                //               ),
-                //             ),
-                //           ],
-                //         ),
-                //       ],
-                //     ),
-                //     Stack(
-                //       children: [
-                //         Container(
-                //           padding: const EdgeInsets.all(8),
-                //           decoration: const BoxDecoration(
-                //             color: Colors.white,
-                //             shape: BoxShape.circle,
-                //           ),
-                //           child: const Icon(Icons.notifications_none,
-                //               color: AppTheme.textDark),
-                //         ),
-                //         Positioned(
-                //           right: 8,
-                //           top: 8,
-                //           child: Container(
-                //             width: 8,
-                //             height: 8,
-                //             decoration: const BoxDecoration(
-                //               color: AppTheme.highlightRed,
-                //               shape: BoxShape.circle,
-                //             ),
-                //           ),
-                //         ),
-                //       ],
-                //     ),
-                //   ],
-                // ),
+                Row(
+                  mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                  children: [
+                    Row(
+                      children: [
+                        const CircleAvatar(
+                          radius: 24,
+                          backgroundColor: AppTheme.primaryGreen,
+                          child:
+                              Text('RK', style: TextStyle(color: Colors.white)),
+                        ),
+                        const SizedBox(width: 12),
+                        Column(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            const Text(
+                              "Ratana's Kitchen",
+                              style: TextStyle(
+                                fontSize: 18,
+                                fontWeight: FontWeight.bold,
+                              ),
+                            ),
+                            Container(
+                              padding: const EdgeInsets.symmetric(
+                                  horizontal: 8, vertical: 2),
+                              decoration: BoxDecoration(
+                                color: Colors.white,
+                                borderRadius: BorderRadius.circular(8),
+                                border: Border.all(color: Colors.grey[300]!),
+                              ),
+                              child: const Text(
+                                'Cookstro',
+                                style: TextStyle(
+                                    fontSize: 10, color: AppTheme.textLight),
+                              ),
+                            ),
+                          ],
+                        ),
+                      ],
+                    ),
+                    Stack(
+                      children: [
+                        Container(
+                          padding: const EdgeInsets.all(8),
+                          decoration: const BoxDecoration(
+                            color: Colors.white,
+                            shape: BoxShape.circle,
+                          ),
+                          child: const Icon(Icons.notifications_none,
+                              color: AppTheme.textDark),
+                        ),
+                        Positioned(
+                          right: 8,
+                          top: 8,
+                          child: Container(
+                            width: 8,
+                            height: 8,
+                            decoration: const BoxDecoration(
+                              color: AppTheme.highlightRed,
+                              shape: BoxShape.circle,
+                            ),
+                          ),
+                        ),
+                      ],
+                    ),
+                  ],
+                ),
                 const SizedBox(height: 30),
 
                 // Orders Section
-                // _buildSectionHeader('Orders', 'Go to Orders'),
-                // const SizedBox(height: 16),
-                // SizedBox(
-                //   height: 110,
-                //   child: ListView(
-                //     scrollDirection: Axis.horizontal,
-                //     children: const [
-                //       OrderCard(
-                //         orderNumber: '34621',
-                //         time: 'Mon 11:00 am - 11:15 am',
-                //         isDelivery: false,
-                //         imageUrls: [
-                //           'https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=100&q=80',
-                //           'https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=100&q=80',
-                //           'https://images.unsplash.com/photo-1572448862527-d3c904757de6?auto=format&fit=crop&w=100&q=80',
-                //         ],
-                //       ),
-                //       OrderCard(
-                //         orderNumber: '34622',
-                //         time: 'Mon 11:00 am - 11:15 am',
-                //         isDelivery: true,
-                //         imageUrls: [
-                //           'https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=100&q=80',
-                //           'https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=100&q=80',
-                //           'https://images.unsplash.com/photo-1572448862527-d3c904757de6?auto=format&fit=crop&w=100&q=80',
-                //         ],
-                //       ),
-                //     ],
-                //   ),
-                // ),
-                // const SizedBox(height: 30),
+                _buildSectionHeader('Orders', 'Go to Orders'),
+                const SizedBox(height: 16),
+                SizedBox(
+                  height: 110,
+                  child: ListView(
+                    scrollDirection: Axis.horizontal,
+                    children: const [
+                      OrderCard(
+                        orderNumber: '34621',
+                        time: 'Mon 11:00 am - 11:15 am',
+                        isDelivery: false,
+                        imageUrls: [
+                          'https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=100&q=80',
+                          'https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=100&q=80',
+                          'https://images.unsplash.com/photo-1572448862527-d3c904757de6?auto=format&fit=crop&w=100&q=80',
+                        ],
+                      ),
+                      OrderCard(
+                        orderNumber: '34622',
+                        time: 'Mon 11:00 am - 11:15 am',
+                        isDelivery: true,
+                        imageUrls: [
+                          'https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=100&q=80',
+                          'https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=100&q=80',
+                          'https://images.unsplash.com/photo-1572448862527-d3c904757de6?auto=format&fit=crop&w=100&q=80',
+                        ],
+                      ),
+                    ],
+                  ),
+                ),
+                const SizedBox(height: 30),
 
                 // Inventory Section
-                // _buildSectionHeader('Inventory', 'Go to Inventory'),
+                _buildSectionHeader('Inventory', 'Go to Inventory'),
                 const SizedBox(height: 16),
                 SizedBox(
                   height: 280,
@@ -163,24 +165,24 @@ class HomeScreen extends StatelessWidget {
                 ),
                 const SizedBox(height: 30),
 
-                // // Menu Section
-                // _buildSectionHeader('Menu', 'Go to Menu'),
-                // const SizedBox(height: 80), // Space for bottom nav
+                // Menu Section
+                _buildSectionHeader('Menu', 'Go to Menu'),
+                const SizedBox(height: 80), // Space for bottom nav
               ],
             ),
           ),
         ),
       ),
       // Floating Action Button embedded in bottom nav area
-      // floatingActionButtonLocation: FloatingActionButtonLocation.centerDocked,
-      // floatingActionButton: FloatingActionButton(
-      //   onPressed: () {},
-      //   backgroundColor: AppTheme.primaryGreen,
-      //   child: const Icon(Icons.receipt_long, color: Colors.white),
-      //   elevation: 4,
-      //   shape: const CircleBorder(),
-      // ),
-      // bottomNavigationBar: const CustomBottomNav(),
+      floatingActionButtonLocation: FloatingActionButtonLocation.centerDocked,
+      floatingActionButton: FloatingActionButton(
+        onPressed: () {},
+        backgroundColor: AppTheme.primaryGreen,
+        child: const Icon(Icons.receipt_long, color: Colors.white),
+        elevation: 4,
+        shape: const CircleBorder(),
+      ),
+      bottomNavigationBar: const CustomBottomNav(),
     );
   }
 

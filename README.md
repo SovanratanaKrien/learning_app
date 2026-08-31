@@ -27,3 +27,10 @@ flutter emulators
 
 // To run the app
 flutter run
+
+// To initial a new git
+git init
+git remote add origin <your-repository-url>
+git add .
+git commit -m "feat: Implement core feature modules with dedicated screens and navigation."
+git push -u origin main

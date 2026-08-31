@@ -53,18 +53,18 @@ class MultiProductScreen extends StatelessWidget {
         'extra cream': const Color(0xFFE2EFE7),
       },
     ),
-    Product(
-      title: 'Caramel Macchiato',
-      description:
-          'Freshly steamed milk with vanilla-flavored syrup marked with espresso and topped with a caramel drizzle.',
-      price: 12,
-      imageUrl:
-          'https://images.unsplash.com/photo-1485808191679-5f86510681a2?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80',
-      addons: {
-        'soy milk': const Color(0xFFE2EFE7),
-        'extra espresso': const Color(0xFFFCE9D8),
-      },
-    ),
+    // Product(
+    //   title: 'Caramel Macchiato',
+    //   description:
+    //       'Freshly steamed milk with vanilla-flavored syrup marked with espresso and topped with a caramel drizzle.',
+    //   price: 12,
+    //   imageUrl:
+    //       'https://images.unsplash.com/photo-1485808191679-5f86510681a2?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80',
+    //   addons: {
+    //     'soy milk': const Color(0xFFE2EFE7),
+    //     'extra espresso': const Color(0xFFFCE9D8),
+    //   },
+    // ),
   ];
 
   @override
